@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="376" viewBox="0 0 1060 376" role="img" aria-labelledby="name desc">
+<title id="name">长三角机场群各月日均 LTO 碳排放量</title>
+<desc id="desc">Mean daily aircraft LTO CO₂ by month on 1,808 complete days, 2019–2023. The lowest monthly mean occurred in 2022-04.</desc>
+<defs><linearGradient id="o" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#199d91" stop-opacity=".3"/><stop offset="1" stop-color="#199d91" stop-opacity=".025"/></linearGradient></defs>
+<rect width="1060" height="376" rx="14" fill="#f7fafb"/>
+<g font-family="Arial, Microsoft YaHei, sans-serif" fill="#153448">
+<text x="34" y="40" text-anchor="start" font-size="23" fill="#103046" font-weight="700">长三角机场群各月日均 LTO 碳排放量</text>
+<text x="35" y="66" text-anchor="start" font-size="16" fill="#476579" font-weight="400">Monthly mean of daily aircraft LTO emissions  ·  t CO₂/day</text>
+<text x="1020" y="40" text-anchor="end" font-size="19" fill="#10766c" font-weight="700">2019 – 2023</text>
+<text x="1020" y="66" text-anchor="end" font-size="15" fill="#476579" font-weight="400">1,808 complete days</text>
+<text x="74" y="320.0" text-anchor="end" font-size="14" fill="#476579" font-weight="400">0</text>
+<path d="M88 315.0H1018" stroke="#d7e3e7"/>
+<text x="74" y="270.0" text-anchor="end" font-size="14" fill="#476579" font-weight="400">2,000</text>
+<path d="M88 265.0H1018" stroke="#d7e3e7"/>
+<text x="74" y="220.0" text-anchor="end" font-size="14" fill="#476579" font-weight="400">4,000</text>
+<path d="M88 215.0H1018" stroke="#d7e3e7"/>
+<text x="74" y="170.0" text-anchor="end" font-size="14" fill="#476579" font-weight="400">6,000</text>
+<path d="M88 165.0H1018" stroke="#d7e3e7"/>
+<text x="74" y="120.0" text-anchor="end" font-size="14" fill="#476579" font-weight="400">8,000</text>
+<path d="M88 115.0H1018" stroke="#d7e3e7"/>
+<text x="181" y="348" text-anchor="middle" font-size="17" fill="#233e53" font-weight="600">2019</text>
+<text x="367" y="348" text-anchor="middle" font-size="17" fill="#233e53" font-weight="600">2020</text>
+<path d="M274 98V315" stroke="#c6d6df" stroke-dasharray="4 4"/>
+<text x="553" y="348" text-anchor="middle" font-size="17" fill="#233e53" font-weight="600">2021</text>
+<path d="M460 98V315" stroke="#c6d6df" stroke-dasharray="4 4"/>
+<text x="739" y="348" text-anchor="middle" font-size="17" fill="#233e53" font-weight="600">2022</text>
+<path d="M646 98V315" stroke="#c6d6df" stroke-dasharray="4 4"/>
+<text x="925" y="348" text-anchor="middle" font-size="17" fill="#233e53" font-weight="600">2023</text>
+<path d="M832 98V315" stroke="#c6d6df" stroke-dasharray="4 4"/>
+<path d="M95.75 133.02 L111.25 126.57 L126.75 136.54 L142.25 134.24 L157.75 132.29 L173.25 132.92 L188.75 124.02 L204.25 129.36 L219.75 127.49 L235.25 127.74 L250.75 127.45 L266.25 132.05 L281.75 131.72 L297.25 264.33 L312.75 250.91 L328.25 245.38 L343.75 214.67 L359.25 196.94 L374.75 174.89 L390.25 157.99 L405.75 153.32 L421.25 146.89 L436.75 156.67 L452.25 167.66 L467.75 191.69 L483.25 215.94 L498.75 151.42 L514.25 134.6 L529.75 149.13 L545.25 168.65 L560.75 162.16 L576.25 227.57 L591.75 185.14 L607.25 165.07 L622.75 210.82 L638.25 217.06 L653.75 192.43 L669.25 182.39 L684.75 254.02 L700.25 291.15 L715.75 276.2 L731.25 241.44 L746.75 208.41 L762.25 195.01 L777.75 223.92 L793.25 236.72 L808.75 246.1 L824.25 238.75 L839.75 176.34 L855.25 153.22 L870.75 149.98 L886.25 133.08 L901.75 130.45 L917.25 128.28 L932.75 113.96 L948.25 113.06 L963.75 130.7 L979.25 129.05 L994.75 136.34 L1010.25 139.7 V315 H95.75 Z" fill="url(#o)"/>
+<path d="M95.75 133.02 L111.25 126.57 L126.75 136.54 L142.25 134.24 L157.75 132.29 L173.25 132.92 L188.75 124.02 L204.25 129.36 L219.75 127.49 L235.25 127.74 L250.75 127.45 L266.25 132.05 L281.75 131.72 L297.25 264.33 L312.75 250.91 L328.25 245.38 L343.75 214.67 L359.25 196.94 L374.75 174.89 L390.25 157.99 L405.75 153.32 L421.25 146.89 L436.75 156.67 L452.25 167.66 L467.75 191.69 L483.25 215.94 L498.75 151.42 L514.25 134.6 L529.75 149.13 L545.25 168.65 L560.75 162.16 L576.25 227.57 L591.75 185.14 L607.25 165.07 L622.75 210.82 L638.25 217.06 L653.75 192.43 L669.25 182.39 L684.75 254.02 L700.25 291.15 L715.75 276.2 L731.25 241.44 L746.75 208.41 L762.25 195.01 L777.75 223.92 L793.25 236.72 L808.75 246.1 L824.25 238.75 L839.75 176.34 L855.25 153.22 L870.75 149.98 L886.25 133.08 L901.75 130.45 L917.25 128.28 L932.75 113.96 L948.25 113.06 L963.75 130.7 L979.25 129.05 L994.75 136.34 L1010.25 139.7" stroke="#087e74" stroke-width="3.3" stroke-linejoin="round" fill="none"/>
+<circle cx="700.25" cy="291.15" r="5" stroke="white" stroke-width="2" fill="#b14b16"/>
+<text x="700.25" y="317.15" text-anchor="middle" font-size="14" fill="#963909" font-weight="700">2022-04 · 954</text>
+<circle cx="948.25" cy="113.06" r="5" stroke="white" stroke-width="2" fill="#b14b16"/>
+<text x="948.25" y="101.06" text-anchor="middle" font-size="14" fill="#963909" font-weight="700">2023-08 · 8,077</text>
+</g></svg>
