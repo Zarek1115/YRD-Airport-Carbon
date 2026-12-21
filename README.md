@@ -2,6 +2,8 @@
 
 **Yangtze River Delta Airport Cluster Daily Carbon Emissions and Operations Database**
 
+[DOI · 10.5281/zenodo.25471294](https://doi.org/10.5281/zenodo.25471294)　·　[Zenodo](https://zenodo.org/records/25471294)
+
 [下载完整数据 · Download ZIP](https://github.com/Zarek1115/YRD-Airport-Carbon/releases/download/v1.0.0/YRD-Airport-Carbon-v1.0.0.zip)　·　[数据字典 · Dictionary](docs/dictionary.md)　·　[引用 · Citation](CITATION.cff)　·　[CC BY 4.0](LICENSE)
 
 2019—2023 年，上海、江苏、浙江、安徽 24 个运输机场的日度航空器起降循环（LTO）燃油消耗与 CO₂ 排放估算，以及同日航班、座位供给、机型和通航点数据。可按机场逐日分析，也可使用已汇总的机场群序列。
@@ -48,9 +50,9 @@ The cluster series uses complete dates only. See the [data dictionary](docs/dict
 
 ## 引用与许可 · Citation and license
 
-王泽源（2026）. 长三角机场群日度碳排放与运营数据库（版本 1.0.0）[数据集]. [GitHub](https://github.com/Zarek1115/YRD-Airport-Carbon/releases/tag/v1.0.0).
+王泽源（2026）. 长三角机场群日度碳排放与运营数据库（版本 1.0.0）[数据集]. Zenodo. [https://doi.org/10.5281/zenodo.25471294](https://doi.org/10.5281/zenodo.25471294)
 
-Wang, Z. (2026). *Yangtze River Delta Airport Cluster Daily Carbon Emissions and Operations Database* (Version 1.0.0) [Data set]. [GitHub](https://github.com/Zarek1115/YRD-Airport-Carbon/releases/tag/v1.0.0).
+Wang, Z. (2026). *长三角机场群日度碳排放与运营数据库* [Yangtze River Delta Airport Cluster Daily Carbon Emissions and Operations Database] (Version 1.0.0) [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25471294](https://doi.org/10.5281/zenodo.25471294)
 
 **作者 · Author**　王泽源 Zeyuan Wang　｜　**指导 · Supervision**　余海珊 Haishan Yu
 

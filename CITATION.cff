@@ -9,6 +9,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-21"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25471294"
 url: "https://github.com/Zarek1115/YRD-Airport-Carbon/releases/tag/v1.0.0"
 abstract: "Daily estimates of aircraft landing and take-off CO2 emissions, operations, departures by aircraft type and top ten connected airports for 24 airports in China's Yangtze River Delta, 2019–2023."
 keywords:
